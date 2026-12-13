@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кофейня Зерно</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Зерно</div>
+    <nav class="menu">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Кофейня «Зерно»</h1>
+      <p>Свежая обжарка, домашняя выпечка и уютная атмосфера в самом центре города.</p>
+      <a href="#menu" class="button">Смотреть меню</a>
+    </div>
+    <div class="hero-img">
+      <img src="images/hero.svg" alt="Чашка кофе">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>О нас</h2>
+    <div class="about-grid">
+      <img src="images/beans.svg" alt="Кофейные зёрна">
+      <div>
+        <p>Мы открылись в 2018 году и с тех пор варим кофе из зёрен, которые сами обжариваем каждую неделю.</p>
+        <p>У нас работают бариста с большим опытом, а десерты наши повара готовят каждое утро.</p>
+        <p>Приходите поработать, встретиться с друзьями или просто отдохнуть с чашкой кофе.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="menu">
+    <h2>Наше меню</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/cup.svg" alt="Капучино">
+        <h3>Капучино</h3>
+        <p>Нежная молочная пена и насыщенный эспрессо.</p>
+        <b>250 ₽</b>
+      </div>
+      <div class="card">
+        <img src="images/croissant.svg" alt="Круассан">
+        <h3>Круассан</h3>
+        <p>Свежий круассан с хрустящей корочкой.</p>
+        <b>180 ₽</b>
+      </div>
+      <div class="card">
+        <img src="images/cake.svg" alt="Чизкейк">
+        <h3>Чизкейк</h3>
+        <p>Классический чизкейк с ягодным соусом.</p>
+        <b>320 ₽</b>
+      </div>
+    </div>
+  </section>
+
+  <section class="map">
+    <h2>Как нас найти</h2>
+    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=37.60%2C55.74%2C37.64%2C55.76&amp;layer=mapnik" title="Карта"></iframe>
+  </section>
+
+  <section class="contacts" id="contacts">
+    <h2>Напишите нам</h2>
+    <form class="form">
+      <label>Ваше имя</label>
+      <input type="text" placeholder="Анастасия" required>
+      <label>Эл. почта</label>
+      <input type="email" placeholder="mail@example.com" required>
+      <label>Сообщение</label>
+      <textarea rows="5" placeholder="Ваш отзыв или вопрос"></textarea>
+      <button type="submit">Отправить</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>Москва, ул. Ленина, 10</p>
+    <p>Ежедневно с 8:00 до 22:00</p>
+    <p>+7 (999) 123-45-67</p>
+  </footer>
+</body>
+</html>
